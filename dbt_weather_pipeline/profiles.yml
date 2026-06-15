@@ -1,0 +1,12 @@
+dbt_weather_pipeline:
+  target: dev
+  outputs:
+    dev:
+      type: bigquery
+      method: oauth
+      project: weather-pipeline-499418
+      dataset: weather_pipeline
+      location: EU
+      threads: 4
+      timeout_seconds: 300
+      priority: interactive

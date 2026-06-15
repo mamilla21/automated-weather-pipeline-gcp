@@ -1,0 +1,13 @@
+.env
+__pycache__/
+*.pyc
+.venv/
+venv/
+target/
+dbt_packages/
+logs/
+.user.yml
+*.log
+*.csv
+*.json
+service-account-key.json
